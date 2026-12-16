@@ -1,7 +1,7 @@
 # Renaldi Caesar Ariesta Nugroho
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:9B0000&height=150&section=header&text=RENALDI%20CAESAR&fontSize=36&fontColor=FFFFFF&fontAlignY=45&desc=INFORMATION%20SYSTEMS%20STUDENT&descSize=14&descAlignY=70" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:101010,100:9B0000&height=150&section=header&text=RENALDI%20CAESAR%20ARIESTA%20NUGROHO&fontSize=36&fontColor=FFFFFF&fontAlignY=45&desc=INFORMATION%20SYSTEMS%20STUDENT&descSize=14&descAlignY=70" width="100%" />
 </p>
 
 <p align="center">
@@ -35,12 +35,6 @@ I'm continuously learning and improving my skills through academic assignments, 
 | [Project_TF](https://github.com/renaldican04/Project_TF) | Sales management system |
 | [Project_TM](https://github.com/renaldican04/Project_TM) | Mobile application UI/UX |
 | [Workshop-Pro](https://github.com/renaldican04/Workshop-Pro) | AI-assisted application development |
-
-### Technologies & Tools
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,html,css,javascript,php,mysql,git,github,vscode" />
-</p>
 
 ### GitHub
 
