@@ -28,17 +28,17 @@ Melalui pembelajaran akademik dan berbagai proyek, saya terus mengembangkan kema
 
 Dua proyek yang menjadi bagian dari pengalaman saya dalam mempelajari dan mengembangkan teknologi informasi.
 
-### 01. MadangNggonku
-
-Website restoran berbasis web yang dirancang untuk menampilkan informasi menu, layanan, dan pengalaman pengguna.
-
-[**Lihat Repository MadangNggonku →**](https://renaldican04.github.io/MadangNggonku/)
-
-### 02. AlvaroPlayStation
+### 01. AlvaroPlayStation
 
 Website rental PlayStation berbasis web yang dirancang untuk mengenalkan informasi layanan dan memberikan pengalaman pengguna yang lebih baik.
 
-[**Lihat Repository AlvaroPlayStation →**](https://renaldican04.github.io/AlvaroPlayStation/)
+[**Lihat AlvaroPlayStation →**](https://renaldican04.github.io/AlvaroPlayStation/)
+
+### 02. MadangNggonku
+
+Website restoran berbasis web yang dirancang untuk menampilkan informasi menu, layanan, dan pengalaman pengguna.
+
+[**Lihat MadangNggonku →**](https://renaldican04.github.io/MadangNggonku/)
 
 ---
 
