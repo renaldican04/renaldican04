@@ -1,52 +1,74 @@
 # Renaldi Caesar Ariesta Nugroho
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:111111,55:5C0000,100\:B51224&height=190&section=header&text=RENALDI%20CAESAR&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=MAHASISWA%20SISTEM%20INFORMASI&descSize=15&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:111111,55:5C0000,100\:B51224\&height=190\&section=header\&text=RENALDI%20CAESAR\&fontSize=42\&fontColor=FFFFFF\&fontAlignY=42\&desc=MAHASISWA%20SISTEM%20INFORMASI\&descSize=15\&descAlignY=65)" width="100%" /> \</p>
+![Banner Renaldi](https://capsule-render.vercel.app/api?type=rect&color=0:111111,55:5C0000,100:B51224&height=190&section=header&text=RENALDI%20CAESAR&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=MAHASISWA%20SISTEM%20INFORMASI&descSize=15&descAlignY=65)
 
-\<p align="center">   \<b>Analisis Data \&nbsp; | \&nbsp; Pengembangan Antarmuka Web\</b> \</p>
+<p align="center">
+
+**Analisis Data · Statistik · Pengembangan Antarmuka Web**
+
+</p>
 
 ---
 
 ## Tentang Saya
 
-Halo! Saya **Renaldi Caesar Ariesta Nugroho**, mahasiswa Sistem Informasi yang memiliki ketertarikan pada bidang analisis data dan pengembangan antarmuka web (*Front-End Development*).
+Halo! Saya **Renaldi Caesar Ariesta Nugroho**, mahasiswa Sistem Informasi yang memiliki ketertarikan pada bidang analisis data, statistik, dan pengembangan antarmuka web (*Front-End Development*).
 
-Saya tertarik mempelajari bagaimana data dapat diolah menjadi informasi yang bermakna serta bagaimana teknologi dapat digunakan untuk membangun aplikasi dan website yang bermanfaat.
+Saya tertarik mempelajari bagaimana data dapat diolah menjadi informasi yang bermakna serta bagaimana teknologi dapat dimanfaatkan untuk membangun aplikasi dan website yang bermanfaat.
 
-Melalui berbagai proyek akademik dan pengembangan mandiri, saya terus mengembangkan kemampuan dalam bidang teknologi informasi.
+Saat ini saya terus mengembangkan kemampuan melalui pembelajaran akademik dan berbagai proyek pengembangan.
 
 ## Bidang Ketertarikan
 
-| Bidang                | Fokus                                           |
-| :-------------------- | :---------------------------------------------- |
-| Analisis Data         | Pengolahan, eksplorasi, dan visualisasi data    |
-| Statistik             | Analisis statistik dan interpretasi data        |
-| Front-End Development | Perancangan antarmuka dan pengembangan website  |
-| Sistem Informasi      | Pengembangan sistem berbasis kebutuhan pengguna |
+| Bidang | Fokus |
+|---|---|
+| Analisis Data | Pengolahan, eksplorasi, dan visualisasi data |
+| Statistik | Analisis statistik dan interpretasi data |
+| Front-End Development | Perancangan antarmuka dan pengembangan website |
+| Sistem Informasi | Pengembangan sistem berdasarkan kebutuhan pengguna |
 
 ## Proyek Unggulan
 
-Dua proyek yang menjadi bagian dari perjalanan saya dalam mempelajari dan mengembangkan teknologi informasi.
+Dua proyek yang saya tampilkan sebagai representasi pengalaman dalam pengembangan website dan sistem informasi.
 
-\<p align="center">   \<a href="[https://github.com/renaldican04/MadangNggonku](https://github.com/renaldican04/MadangNggonku)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=renaldican04&repo=MadangNggonku&theme=dark&bg_color=111111&title_color=E32636&text_color=FFFFFF&icon_color=E32636&border_color=5C0000](https://github-readme-stats.vercel.app/api/pin/?username=renaldican04\&repo=MadangNggonku\&theme=dark\&bg_color=111111\&title_color=E32636\&text_color=FFFFFF\&icon_color=E32636\&border_color=5C0000)" />   \</a>   \<a href="[https://github.com/renaldican04/AlvaroPlayStation](https://github.com/renaldican04/AlvaroPlayStation)">     \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=renaldican04&repo=AlvaroPlayStation&theme=dark&bg_color=111111&title_color=E32636&text_color=FFFFFF&icon_color=E32636&border_color=5C0000](https://github-readme-stats.vercel.app/api/pin/?username=renaldican04\&repo=AlvaroPlayStation\&theme=dark\&bg_color=111111\&title_color=E32636\&text_color=FFFFFF\&icon_color=E32636\&border_color=5C0000)" />   \</a> \</p>
+### 01. MadangNggonku
 
-\<p align="center">   \<a href="[https://github.com/renaldican04?tab=repositories](https://github.com/renaldican04?tab=repositories)">     \*\*Jelajahi Repository Lainnya →\*\*   \</a> \</p>
+**Pengembangan Website**
 
-## Teknologi dan Perangkat
+Proyek pengembangan website yang menjadi bagian dari pengalaman saya dalam membangun aplikasi berbasis web.
 
-\<p align="left">
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,html,css,javascript,php,mysql,git,github,vscode](https://skillicons.dev/icons?i=python,html,css,javascript,php,mysql,git,github,vscode)" />
-\</p>
+[ Lihat Repository MadangNggonku →](https://github.com/renaldican04/MadangNggonku)
 
-Selain itu, saya juga mempelajari penggunaan Pandas, NumPy, Matplotlib, dan Microsoft Excel untuk pengolahan serta visualisasi data.
+### 02. AlvaroPlayStation
+
+**Pengembangan Website**
+
+Proyek website yang berkaitan dengan kebutuhan layanan PlayStation dan pengembangan antarmuka web.
+
+[ Lihat Repository AlvaroPlayStation →](https://github.com/renaldican04/AlvaroPlayStation)
 
 ---
 
-\<p align="center">
-&#x20; \<b>RENALDI CAESAR ARIESTA NUGROHO\</b>
-&#x20; \<br/>
-&#x20; \<sub>Mahasiswa Sistem Informasi · Analisis Data · Pengembangan Web\</sub>
-\</p>
+## Teknologi dan Perangkat
 
-\<p align="center">
-&#x20; \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:9B0000,100:111111&height=8&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:9B0000,100:111111\&height=8\&section=footer)" width="100%" />
-\</p>
+![My Skills](https://skillicons.dev/icons?i=python,html,css,javascript,php,mysql,git,github,vscode)
+
+Selain itu, saya juga mempelajari Pandas, NumPy, Matplotlib, dan Microsoft Excel untuk mendukung pengolahan serta visualisasi data.
+
+---
+
+## Temukan Saya
+
+[![GitHub](https://img.shields.io/badge/GitHub-Renaldican04-181717?style=for-the-badge&logo=github)](https://github.com/renaldican04)
+
+---
+
+![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:9B0000,100:111111&height=8&section=footer)
+
+<p align="center">
+
+**RENALDI CAESAR ARIESTA NUGROHO**
+
+Mahasiswa Sistem Informasi
+
+</p>
