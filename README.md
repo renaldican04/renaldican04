@@ -1,6 +1,6 @@
 # Renaldi Caesar Ariesta Nugroho
 
-![Banner Renaldi](https://capsule-render.vercel.app/api?type=rect&color=0:111111,55:5C0000,100:B51224&height=190&section=header&text=RENALDI%20CAESAR&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=MAHASISWA%20SISTEM%20INFORMASI&descSize=15&descAlignY=65)
+![Banner Renaldi](https://capsule-render.vercel.app/api?type=rect&color=0:111111,55:5C0000,100:B51224&height=190&section=header&text=RENALDI%20CAESAR%20ARIESTA%20NUGROHO&fontSize=42&fontColor=FFFFFF&fontAlignY=42&desc=MAHASISWA%20SISTEM%20INFORMASI&descSize=15&descAlignY=65)
 
 <p align="center">
 
@@ -62,8 +62,6 @@ Selain itu, saya juga mempelajari Pandas, NumPy, Matplotlib, dan Microsoft Excel
 [![GitHub](https://img.shields.io/badge/GitHub-Renaldican04-181717?style=for-the-badge&logo=github)](https://github.com/renaldican04)
 
 ---
-
-![Footer](https://capsule-render.vercel.app/api?type=rect&color=0:9B0000,100:111111&height=8&section=footer)
 
 <p align="center">
 
