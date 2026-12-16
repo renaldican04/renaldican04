@@ -32,13 +32,13 @@ Dua proyek yang menjadi bagian dari pengalaman saya dalam mempelajari dan mengem
 
 Website restoran berbasis web yang dirancang untuk menampilkan informasi menu, layanan, dan pengalaman pengguna.
 
-[**Lihat Repository MadangNggonku →**](https://github.com/renaldican04/MadangNggonku)
+[**Lihat Repository MadangNggonku →**](https://renaldican04.github.io/MadangNggonku/)
 
 ### 02. AlvaroPlayStation
 
 Website rental PlayStation berbasis web yang dirancang untuk mengenalkan informasi layanan dan memberikan pengalaman pengguna yang lebih baik.
 
-[**Lihat Repository AlvaroPlayStation →**](https://github.com/renaldican04/AlvaroPlayStation)
+[**Lihat Repository AlvaroPlayStation →**](https://renaldican04.github.io/AlvaroPlayStation/)
 
 ---
 
